@@ -1,0 +1,20 @@
+{
+  "itemGroup.etbw2_curios": "暗影饰品",
+  "curios.identifier.shadow_curios": "寻光勇士的护身符",
+  "item.etbw2_curios.shadow_amulet": "暗影护身符",
+  "item.etbw2_curios.nightmare_amulet": "梦魇护身符",
+  "curios.slot.shadow_curios": "寻光勇士的护身符",
+  "tooltip.etbw2_curios.shadow_amulet.level": "等级: %s",
+  "tooltip.etbw2_curios.shadow_amulet.durability": "耐久: %s",
+  "tooltip.etbw2_curios.shadow_amulet.dimension": "生效维度: 暗影之地 / 末地",
+  "tooltip.etbw2_curios.shadow_amulet.effects": "增益效果（基于等级）:",
+  "tooltip.etbw2_curios.shadow_amulet.effects_detail": "抗性、力量、再生、速度",
+  "tooltip.etbw2_curios.shadow_amulet.immunity": "免疫暗影巨魔的暗影伤害",
+  "tooltip.etbw2_curios.shadow_amulet.upgrade_hint": "在铁砧中使用%s升级（消耗 %s 级经验）",
+  "tooltip.etbw2_curios.shadow_amulet.repair_hint": "在铁砧中使用%s修复（消耗 %s 级经验）",
+  "tooltip.etbw2_curios.nightmare_amulet.1": "佩戴该饰品可以免疫梦魇循踪兽的攻击所带来的负面效果",
+  "tooltip.etbw2_curios.nightmare_amulet.2": "需要安装「生于混沌」模组",
+  "tooltip.etbw2_curios.nightmare_amulet.immune": "免疫梦魇循踪兽攻击效果:",
+  "effect.born_in_chaos_v1.gaze_of_terror": "恐惧凝视",
+  "effect.born_in_chaos_v1.magic_depletion": "魔力耗尽"
+}

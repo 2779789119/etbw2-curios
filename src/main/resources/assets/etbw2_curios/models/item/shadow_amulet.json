@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "etbw2_curios:item/shadow_amulet"
+  }
+}

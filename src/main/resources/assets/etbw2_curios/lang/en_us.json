@@ -1,0 +1,21 @@
+{
+  "itemGroup.etbw2_curios": "ETBW2 Curios",
+  "curios.name.shadow_curios": "Amulet of the Lightseeker",
+  "curios.modifiers.shadow_curios": "Shadow Curio",
+  "item.etbw2_curios.shadow_amulet": "Shadow Amulet",
+  "item.etbw2_curios.nightmare_amulet": "Nightmare Amulet",
+  "curios.slot.shadow_curios": "Shadow Curio",
+  "tooltip.etbw2_curios.shadow_amulet.level": "Tier: %s",
+  "tooltip.etbw2_curios.shadow_amulet.durability": "Durability: %s",
+  "tooltip.etbw2_curios.shadow_amulet.dimension": "Active in: Shadowlands / The End",
+  "tooltip.etbw2_curios.shadow_amulet.effects": "Effects (based on tier):",
+  "tooltip.etbw2_curios.shadow_amulet.effects_detail": "Resistance, Strength, Regeneration, Speed",
+  "tooltip.etbw2_curios.shadow_amulet.immunity": "Immune to Shadow Damnation",
+  "tooltip.etbw2_curios.shadow_amulet.upgrade_hint": "Upgrade with %s in Anvil (%s XP)",
+  "tooltip.etbw2_curios.shadow_amulet.repair_hint": "Repair with %s in Anvil (%s XP)",
+  "tooltip.etbw2_curios.nightmare_amulet.1": "Grants protection against Nightmare Stalkers",
+  "tooltip.etbw2_curios.nightmare_amulet.2": "Only effective when Born in Chaos is installed",
+  "tooltip.etbw2_curios.nightmare_amulet.immune": "Immune to Nightmare Stalker effects:",
+  "effect.born_in_chaos_v1.gaze_of_terror": "Gaze of Terror",
+  "effect.born_in_chaos_v1.magic_depletion": "Mana Drain"
+}

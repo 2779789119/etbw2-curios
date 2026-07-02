@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "etbw2_curios:shadow_amulet",
+    {
+      "id": "etbw2_curios:nightmare_amulet",
+      "required": false
+    }
+  ]
+}
