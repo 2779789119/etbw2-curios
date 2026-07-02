@@ -1,5 +1,7 @@
 # ETBW2 Curios Accessories Mod
 
+[![License: LGPL-2.1](https://img.shields.io/badge/License-LGPL--2.1-blue.svg)](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
+
 ## 简介
 ETBW2 整合包专属 Curios API 饰品模组，提供暗影护身符和梦魇护身符两个饰品。
 
